@@ -5,6 +5,9 @@ A military/industrial-themed dashboard to manage Python tools and Dash applicati
 ![Theme: Military Console](https://img.shields.io/badge/Theme-Military%20Console-olive)
 ![Port: 8060](https://img.shields.io/badge/Port-8060-green)
 
+For proposed open-source deployment, starter packages, security gates, and
+contribution paths, see the [open-source deployment action plan](docs/open_source_deployment_plan.md).
+
 ## Features
 
 - **Two Tabs**:
