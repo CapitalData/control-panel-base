@@ -18,28 +18,27 @@ fi
 # Create virtual environment if it doesn't exist
 if [ ! -d "$SCRIPT_DIR/venv" ]; then
     echo "📦 Creating virtual environment..."
-    python3 -m venv "$SCRIPT_DIR/venv"
+    if ! python3 -m venv "$SCRIPT_DIR/venv"; then
+        echo "❌ Failed to create virtual environment"
+        exit 1
+    fi
     echo "✅ Virtual environment created"
 fi
 
 # Activate virtual environment
 echo "🔧 Activating virtual environment..."
-source "$SCRIPT_DIR/venv/bin/activate"
-
-# Check if dependencies are installed
-echo "Checking dependencies..."
-if python -c "import dash, dash_bootstrap_components, dash_cytoscape, psutil, yaml" 2>/dev/null; then
-    echo "✅ All dependencies installed"
-else
-    echo "📦 Installing dependencies..."
-    pip install -r "$SCRIPT_DIR/requirements.txt"
-    if [ $? -eq 0 ]; then
-        echo "✅ Dependencies installed successfully"
-    else
-        echo "❌ Failed to install dependencies"
-        exit 1
-    fi
+if ! source "$SCRIPT_DIR/venv/bin/activate"; then
+    echo "❌ Failed to activate virtual environment"
+    exit 1
 fi
+
+# Install all declared dependencies, including additions to existing environments.
+echo "📦 Installing dependencies..."
+if ! python -m pip install -r "$SCRIPT_DIR/requirements.txt"; then
+    echo "❌ Failed to install dependencies"
+    exit 1
+fi
+echo "✅ Dependencies installed successfully"
 
 echo ""
 echo "======================================"

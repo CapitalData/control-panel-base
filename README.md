@@ -290,6 +290,10 @@ If you want to change what gets parsed and what gets written to Google Sheets, t
 
 ## Requirements
 
+The standalone `./start.sh` installs all dependencies from `requirements.txt`
+into its `venv` on each launch. In the meta-repo, re-run the root bootstrap
+after requirements change; the normal meta-repo launcher does not install them.
+
 ```bash
 # Preferred (uses uv for fast installs):
 uv pip install -r requirements.txt
