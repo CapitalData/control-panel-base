@@ -1,0 +1,1277 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Teachable documentation for the retro Control Panel command station">
+      
+      
+      
+        <link rel="canonical" href="https://gunnarklee.github.io/control_panel_dist/open_source_deployment_plan/">
+      
+      
+        <link rel="prev" href="../dash_compliance/">
+      
+      
+        <link rel="next" href="../quizzes/docs_workflow_quiz_01.json">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Open-source Deployment Plan - Control Panel Command Station Docs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="brown" data-md-color-accent="amber">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#open-source-deployment-and-starter-packages" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="Control Panel Command Station Docs" class="md-header__button md-logo" aria-label="Control Panel Command Station Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Control Panel Command Station Docs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Open-source Deployment Plan
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="brown" data-md-color-accent="amber"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="brown" data-md-color-accent="lime"  aria-hidden="true"  type="radio" name="__palette" id="__palette_1">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/gunnarklee/control_panel_dist" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    control_panel_dist
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="Control Panel Command Station Docs" class="md-nav__button md-logo" aria-label="Control Panel Command Station Docs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Control Panel Command Station Docs
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/gunnarklee/control_panel_dist" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    control_panel_dist
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../DEMO_project_documentation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    DEMO Project Documentation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../DEMO_project_documentation_slides/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Slide Deck
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Developer Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Developer Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dash_compliance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dash Compliance Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Open-source Deployment Plan
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Open-source Deployment Plan
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#goal-and-recommendation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Goal and recommendation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-exists-today" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What exists today
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#release-options" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Release options
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#proposed-starter-packages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Proposed starter packages
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Proposed starter packages">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-essentials-public-core" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Essentials: public core
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-learn-training-and-documentation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Learn: training and documentation
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-private-ai-local-or-trusted-host-assistant" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Private AI: local or trusted-host assistant
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-daily-work-basic-productivity" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Daily Work: basic productivity
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-finance-integration-privateopt-in-candidate" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Finance integration: private/opt-in candidate
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6-custom-app-developer-contribution-starter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Custom App Developer: contribution starter
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ordered-action-plan-and-release-gates" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Ordered action plan and release gates
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Ordered action plan and release gates">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#security-and-distribution-decisions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Security and distribution decisions
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#contributions-and-upstream-flow" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Contributions and upstream flow
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#reference-log" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Reference log
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quizzes
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Quizzes
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../quizzes/docs_workflow_quiz_01.json" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Docs Workflow Fundamentals
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../quizzes/docs_workflow_quiz_02.json" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MkDocs Build Lifecycle
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../quizzes/docs_workflow_quiz_03.json" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    GitHub Pages Delivery
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../quizzes/docs_workflow_quiz_04.json" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Docusaurus Strategy
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../quizzes/docs_workflow_quiz_05.json" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting Runbooks
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="open-source-deployment-and-starter-packages">Open-source deployment and starter packages<a class="headerlink" href="#open-source-deployment-and-starter-packages" title="Permanent link">&para;</a></h1>
+<p><strong>Status: proposed action plan, not an available distribution.</strong> Owners and
+release dates below are suggested roles and sequencing, not commitments.</p>
+<h2 id="goal-and-recommendation">Goal and recommendation<a class="headerlink" href="#goal-and-recommendation" title="Permanent link">&para;</a></h2>
+<p>Make the Control Panel a configurable, self-hosted starting point for basic
+digital-enablement tools and user-created applications. A small public core
+should work without company credentials or private repositories. Users should
+be able to select optional tools, customize their panel, and contribute
+improvements back upstream.</p>
+<p>Recommend a <strong>public core plus optional, independently licensed packages</strong>:</p>
+<ol>
+<li>Release a reviewed Control Panel core and a small example app.</li>
+<li>Provide an operator-managed Docker Compose deployment with optional profiles,
+   plus a documented source/virtual-environment development path.</li>
+<li>Keep real customer data, business integrations, secrets, and unapproved
+   packages private. Install or configure optional apps separately.</li>
+<li>Once the basic release is secure and supportable, consider a guided catalog
+   and lifecycle management. Do not start with automatic container management.</li>
+</ol>
+<p>This is a plan, not a claim that profiles, package installation, access
+controls, containers, or any of the starter packages below currently exist.</p>
+<h2 id="what-exists-today">What exists today<a class="headerlink" href="#what-exists-today" title="Permanent link">&para;</a></h2>
+<ul>
+<li><code>apps_config.yaml</code> defines Python tools, Dash apps,
+  panel groups, and personas; paths currently resolve relative to the parent
+  of the Control Panel directory. The loader reads that file next to the app
+  and does not currently implement a separate package manifest.</li>
+<li><code>controlpanel_app.py</code> starts local subprocesses and
+  exposes process controls and logs. Its debug setting defaults to enabled.
+  The existing persona selection filters the UI; it is <strong>not</strong> an authorization
+  boundary. A browser or direct request must not be trusted to enforce roles.</li>
+<li><code>requirements.txt</code> combines panel dependencies with
+  several integration and documentation dependencies. A minimal core and
+  separately installable app dependencies still need to be established.</li>
+<li>This checkout does not contain a Control Panel Dockerfile, Compose
+  distribution, or root <code>LICENSE</code>, <code>CONTRIBUTING.md</code>, or <code>SECURITY.md</code>.
+  The existing production workflow refers to a different directory layout and
+  its deployment steps are placeholders; it is not evidence of a deployable
+  Control Panel.</li>
+<li>Apps and shared code are owned by separate repositories or packages, and
+  may have different access, licensing, and dependency requirements. A
+  working internal checkout is not proof that its submodules are public or
+  redistributable.</li>
+</ul>
+<h2 id="release-options">Release options<a class="headerlink" href="#release-options" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Path</th>
+<th>Advantages</th>
+<th>Costs and constraints</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Public core + optional packages (recommended)</strong></td>
+<td>Small clean public surface; independent releases; contributors can fork the core and submit PRs</td>
+<td>Requires an explicit extension contract, compatibility testing, and license/provenance review</td>
+</tr>
+<tr>
+<td><strong>Sanitized public meta-repository</strong></td>
+<td>Familiar multi-repo development and pinned revisions</td>
+<td>Every included repository, revision, URL, history, asset, and license must be reviewed; private submodules cannot be required for a clean public checkout</td>
+</tr>
+<tr>
+<td><strong>NOMAD-style managed appliance later</strong></td>
+<td>Guided catalog, installation and updates for non-developers</td>
+<td>Larger maintenance and privilege boundary; orchestration, upgrades, recovery, authorization, and supply-chain controls must be designed first</td>
+</tr>
+<tr>
+<td><strong>Link-only portal</strong></td>
+<td>Smallest initial deployment; external apps are installed and administered independently</td>
+<td>Panel cannot manage their lifecycle; each app still needs its own security and support</td>
+</tr>
+</tbody>
+</table>
+<p>Do not make an existing internal repository public merely by adding
+<code>.gitignore</code>: that does not remove previously committed data or credentials.
+Choose between a reviewed history and a new curated public repository after an
+owner-led privacy, provenance, and licensing review. A new repository can still
+accept upstream contributions via forks and pull requests; do not rewrite any
+existing shared history without explicit approval.</p>
+<h2 id="proposed-starter-packages">Proposed starter packages<a class="headerlink" href="#proposed-starter-packages" title="Permanent link">&para;</a></h2>
+<p>These are <strong>package designs</strong>, not installable profiles. The names in
+backticks refer to current registry IDs where noted. External alternatives are
+independently operated products, not bundled dependencies. For each package,
+the release team must verify source availability, licenses, versions, security,
+dependency compatibility, and redistribution rights before publication.</p>
+<h3 id="1-essentials-public-core">1. Essentials: public core<a class="headerlink" href="#1-essentials-public-core" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Audience / outcome:</strong> a new user can open a panel and launch a safe sample
+  application without configuring a commercial account.</li>
+<li><strong>Proposed contents:</strong> Control Panel, documentation, a tiny synthetic-data
+  example app, an empty custom-app slot, and only the core dependencies.</li>
+<li><strong>Prerequisites:</strong> supported Python or container runtime; no real data,
+  credentials, external service, or network connection after installation.</li>
+<li><strong>Data / validation:</strong> disposable sample data only. On a clean machine,
+  install, launch the panel and sample, stop both, restart, and verify state
+  and error messages. These are acceptance criteria, not verified support.</li>
+<li><strong>Gate:</strong> server-side admin authorization and the security baseline below;
+  verify the sample app's own exposure and license.</li>
+</ul>
+<h3 id="2-learn-training-and-documentation">2. Learn: training and documentation<a class="headerlink" href="#2-learn-training-and-documentation" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Audience / outcome:</strong> self-hosted learning material and an introduction
+  to building a custom app.</li>
+<li><strong>Proposed contents:</strong> Essentials plus <code>learning-platform</code>; consider an
+  independently deployed documentation service. <code>docs-server</code> is currently
+  registered against a meta-repository path and is not a standalone package.</li>
+<li><strong>Prerequisites:</strong> review Learning Platform and course-content licenses,
+  download rights, user-data handling, and offline behavior. No course or
+  content is included by default until approved.</li>
+<li><strong>Data / validation:</strong> synthetic course and sample quiz; start the app,
+  complete a lesson, and restart without importing private data. Confirm
+  backup and restore if progress is persisted.</li>
+<li><strong>Alternative:</strong> <a href="https://learningequality.org/kolibri/">Kolibri</a> as a
+  separately evaluated learning service; its licensing and content terms must
+  be checked independently.</li>
+</ul>
+<h3 id="3-private-ai-local-or-trusted-host-assistant">3. Private AI: local or trusted-host assistant<a class="headerlink" href="#3-private-ai-local-or-trusted-host-assistant" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Audience / outcome:</strong> a user connects to an explicitly chosen local model
+  service and chats without requiring a hosted AI account.</li>
+<li><strong>Proposed contents:</strong> Essentials plus <code>ollama-llm</code> and <code>ollama-chat</code>;
+  <code>phoenix-arize</code> is optional and disabled by default.</li>
+<li><strong>Prerequisites:</strong> separate model runtime and model download, or a separately
+  configured compatible endpoint. Resource needs depend on the selected model;
+  measure CPU, memory, disk, and GPU requirements before documenting a minimum.</li>
+<li><strong>Data / validation:</strong> warn that prompts, traces, and model downloads may
+  contain or transmit sensitive information. Verify endpoint identity, local
+  connectivity, failure reporting, disabled-by-default tracing, and a synthetic
+  prompt. No claim of offline operation until tested.</li>
+<li><strong>Gate:</strong> authentication, network controls, model and dependency licenses,
+  and a clear retention/deletion policy.</li>
+</ul>
+<h3 id="4-daily-work-basic-productivity">4. Daily Work: basic productivity<a class="headerlink" href="#4-daily-work-basic-productivity" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Audience / outcome:</strong> a starter workspace for notes and checklists.</li>
+<li><strong>Proposed contents:</strong> Essentials plus <code>daily-use-aggregator</code>, subject to a
+  dependency and privacy review. Email triage and <code>data-capture-email-server</code>
+  are separate opt-ins, not prerequisites for a basic workspace.</li>
+<li><strong>Prerequisites:</strong> identify which linked services need separate installation,
+  network access, credentials, or licenses; provide a no-credential sample mode.</li>
+<li><strong>Data / validation:</strong> create a synthetic note, back it up and restore it;
+  document where local files live. Email is enabled only after a deliberate
+  credential and access setup.</li>
+<li><strong>Alternative:</strong> evaluate <a href="https://github.com/dullage/flatnotes">Flatnotes</a>
+  as a separate notes service rather than claiming it is already integrated.</li>
+</ul>
+<h3 id="5-finance-integration-privateopt-in-candidate">5. Finance integration: private/opt-in candidate<a class="headerlink" href="#5-finance-integration-privateopt-in-candidate" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Audience / outcome:</strong> internal operators integrate invoice and finance
+  workflows; <strong>not part of the initial public core</strong>.</li>
+<li><strong>Candidate registry IDs:</strong> <code>finance-tracker</code>, <code>invoice-tool</code>,
+  <code>invoice-parser</code>, and <code>qb-invoice-sync</code>; select independently rather than
+  requiring every integration.</li>
+<li><strong>Prerequisites:</strong> explicit approvals for source and shared-package
+  provenance and licensing; separate Google/QuickBooks credentials and test
+  accounts; server-side user isolation; documented external-service costs and
+  dependencies. A sibling <code>acd_shared</code> package has outstanding publication
+  and license/provenance gates.</li>
+<li><strong>Data / validation:</strong> synthetic invoices only, least-privilege credentials,
+  test-mode external integrations, authorization tests, backup/restore, and
+  explicit user approval for writes. Never ship real invoices, tokens, notebook
+  outputs, or account exports.</li>
+</ul>
+<h3 id="6-custom-app-developer-contribution-starter">6. Custom App Developer: contribution starter<a class="headerlink" href="#6-custom-app-developer-contribution-starter" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Audience / outcome:</strong> a developer creates a small app, registers it in the
+  panel, and can propose reusable improvements upstream.</li>
+<li><strong>Proposed contents:</strong> Essentials plus a documented minimal app scaffold,
+  registry entry example, test fixture, and contribution guide.</li>
+<li><strong>Prerequisites:</strong> only reviewed app code and approved dependencies. Clearly
+  distinguish a trusted local app from an untrusted third-party container or
+  script; registration is permission to execute code, not a sandbox.</li>
+<li><strong>Validation:</strong> from a clean checkout, create an example app, register it,
+  launch and stop it, verify port collisions and error reporting, then submit
+  its general-purpose changes through a fork and pull request. Custom data and
+  secrets remain local and untracked.</li>
+</ul>
+<h2 id="ordered-action-plan-and-release-gates">Ordered action plan and release gates<a class="headerlink" href="#ordered-action-plan-and-release-gates" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Suggested owner</th>
+<th>Work</th>
+<th>Exit criteria</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0. Approve scope</td>
+<td>Product owner + maintainers</td>
+<td>Choose the public core, supported platforms, ownership, package inclusion, project name, and release model. Inventory apps, data, assets, dependencies, and submodule visibility.</td>
+<td>Written public/private inventory and a named maintainer for each public component.</td>
+</tr>
+<tr>
+<td>1. Resolve publication risks</td>
+<td>Security + legal/owners</td>
+<td>Rotate any exposed credentials; review current tree, historical commits, notebook outputs, logs, images, archives, and releases. Assess each component's license and provenance, including <code>acd_shared</code> and bundled course data. Define a private vulnerability-reporting contact.</td>
+<td>Owners approve licenses, data removal, access and disclosure plan; no known active exposed secrets in the proposed release. Secret scanning is a control, not proof of cleanliness.</td>
+</tr>
+<tr>
+<td>2. Define extension contract</td>
+<td>Core maintainer</td>
+<td>Split core dependencies from app dependencies. Specify versioned app metadata, paths, lifecycle, readiness, error reporting, configuration and persistent data. Define whether third-party apps use links, local processes, or containers; reject ambiguous or unsafe paths.</td>
+<td>A sample app can be registered, started and stopped in tests; invalid IDs, paths and port conflicts produce explicit errors. Core does not require private repos.</td>
+</tr>
+<tr>
+<td>3. Establish secure deployment</td>
+<td>Security + core maintainers</td>
+<td>Define admin/operator/user permissions; enforce them on the server for every callback and API, including subprocess controls, logs, app routes, and configuration. Default to loopback, debug off, no public proxy or tunnels. Document TLS, sessions, CSRF, secrets, secure logging, rate limits, backups, and recovery.</td>
+<td>Automated negative tests show unauthenticated and unauthorized users cannot start/stop apps, access logs, or invoke app callbacks directly. Each packaged app has its own enforced access boundary; HTTPS alone is not authorization.</td>
+</tr>
+<tr>
+<td>4. Deliver Essentials</td>
+<td>Release maintainer</td>
+<td>Produce a versioned, reproducible source release and an operator-managed Compose deployment; pin dependencies/images by approved version or digest, provide health checks and volumes, and publish supported-platform instructions.</td>
+<td>Clean-install tests on each explicitly supported platform: launch sample, stop/restart, backup/restore, upgrade and rollback; verify no developer-machine paths or credentials are needed.</td>
+</tr>
+<tr>
+<td>5. Pilot optional packages</td>
+<td>Package maintainers</td>
+<td>Implement Learn, Private AI, Daily Work, and custom-app scaffold individually after their prerequisites pass. Keep Finance private/opt-in until approved. Record package-specific data paths, resource requirements, privileges, network behavior, and licensing.</td>
+<td>Each package passes clean install, optional-service failure, authorization, backup/restore and uninstall-with-data-preservation tests. Disabled packages start no services.</td>
+</tr>
+<tr>
+<td>6. Open source and maintain</td>
+<td>Project owner + maintainers</td>
+<td>Add approved license files, <code>CONTRIBUTING.md</code>, <code>SECURITY.md</code>, code of conduct, release notes, issue/PR templates, CI, dependency and secret scanning, and a support policy. Decide on a public roadmap and issue triage.</td>
+<td>Public release is independently installable, documented, versioned, and reviewed; an outside contributor can open a PR without internal credentials.</td>
+</tr>
+<tr>
+<td>7. Evaluate managed catalog</td>
+<td>Core + security maintainers</td>
+<td>Only after earlier gates, evaluate guided setup, a curated app catalog, updates, and resource checks.</td>
+<td>Threat model and independent review cover installation, image trust, rollback, access, failure and recovery before enabling any automatic lifecycle control.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="security-and-distribution-decisions">Security and distribution decisions<a class="headerlink" href="#security-and-distribution-decisions" title="Permanent link">&para;</a></h3>
+<ul>
+<li>A persona or hidden card is not access control. Protect the panel <strong>and</strong>
+  each app; an authenticated reverse proxy alone does not make downstream
+  services safe if they remain reachable directly.</li>
+<li>The panel can execute programs and expose logs. Treat admin access as
+  privileged. Do not allow arbitrary user-supplied commands, mounts, images,
+  ports, or environment variables without an explicit trusted-admin workflow.</li>
+<li>Do not mount the host Docker socket into the public panel as a shortcut.
+  Docker daemon access can amount to host-level control. Prefer operator-run
+  Compose first; any later privileged helper needs a separate threat model,
+  narrow API, isolation, auditing, and independent review.</li>
+<li>Separate immutable application releases from user configuration, encrypted
+  secrets, and persistent data. Define backup, restore, upgrades, rollback and
+  uninstall behavior before exposing update controls.</li>
+<li>Prefer private networking or a VPN for initial deployments; production
+  internet exposure requires authenticated TLS, access controls, and a
+  deployment-specific review. Disabling debug is necessary but not sufficient.</li>
+<li>Review all planned defaults, telemetry, network calls, and error messages.
+  No API token, notebook output, or customer data belongs in releases or logs.</li>
+</ul>
+<h2 id="contributions-and-upstream-flow">Contributions and upstream flow<a class="headerlink" href="#contributions-and-upstream-flow" title="Permanent link">&para;</a></h2>
+<p>Use the reviewed public core as the upstream project. A worker or public
+contributor forks it, develops a focused feature branch, runs documented tests,
+and submits a pull request. Maintainers review security, license provenance,
+documentation, and compatibility before merging. Downstream installations keep
+their configuration, secrets, and proprietary apps separate; sync core changes
+from upstream rather than copying the whole meta-repository. Contributions
+that span submodules need independent repository revisions and an intentional
+meta-repo pointer update.</p>
+<h2 id="reference-log">Reference log<a class="headerlink" href="#reference-log" title="Permanent link">&para;</a></h2>
+<p>Reviewed 2026-12-03. Links are references and do not imply endorsement,
+integration, or permission to redistribute third-party content.</p>
+<table>
+<thead>
+<tr>
+<th>Resource</th>
+<th>What to use or investigate</th>
+<th>Important limits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/crosstalk-solutions/project-nomad">Project N.O.M.A.D. repository</a></td>
+<td>Command Center, setup experience, optional app catalog, offline-oriented tools, contribution and security documents</td>
+<td>Its README says it has no authentication and is not designed for direct internet exposure. Its Apache-2.0 license does not decide the Control Panel's license.</td>
+</tr>
+<tr>
+<td><a href="https://raw.githubusercontent.com/Crosstalk-Solutions/project-nomad/main/install/management_compose.yaml">N.O.M.A.D. Compose template</a></td>
+<td>Study health checks, persistent storage, logging and optional services</td>
+<td>It mounts the Docker socket and includes privileged host-facing mechanisms; do not copy this trust model into the public panel.</td>
+</tr>
+<tr>
+<td><a href="https://docs.docker.com/compose/how-tos/profiles/">Docker Compose profiles</a></td>
+<td>Potential way to activate independently reviewed optional services</td>
+<td>Profiles select services, not permissions or an application package manager. Nothing in this repo implements them yet.</td>
+</tr>
+<tr>
+<td><a href="https://caddyserver.com/docs/automatic-https">Caddy automatic HTTPS</a></td>
+<td>Candidate TLS reverse proxy for a separately secured deployment</td>
+<td>TLS is not authentication; public certificates and local trust have different prerequisites.</td>
+</tr>
+<tr>
+<td><a href="https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/configuring-a-remote-repository-for-a-fork">GitHub fork upstream setup</a></td>
+<td>Fork/upstream synchronization for contributions</td>
+<td>A fork alone does not sanitize an internal repository or grant access to private submodules.</td>
+</tr>
+<tr>
+<td><a href="https://docs.github.com/en/code-security/secret-scanning/introduction/about-secret-scanning">GitHub secret scanning</a></td>
+<td>Detection and response for exposed credentials</td>
+<td>Rotate exposed credentials; scans do not replace manual review or make Git history safe automatically.</td>
+</tr>
+<tr>
+<td><a href="https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/adding-a-code-of-conduct-to-your-project">GitHub community health guidance</a></td>
+<td>Community conduct, maintainership and governance</td>
+<td>Adopt policies only with a real enforcement and reporting process.</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+      
+      
+    
+    <a href="https://github.com/gunnarklee/control_panel_dist" target="_blank" rel="noopener" title="github.com" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.top", "navigation.expand", "navigation.sections", "navigation.tracking", "toc.integrate", "content.code.copy", "search.highlight", "search.suggest"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
