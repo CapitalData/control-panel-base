@@ -164,6 +164,15 @@ dash_apps:
     port: 8091
     description: Visualize local Copilot Chat model usage from debug log files
 
+  - id: project-manager
+    name: Project Manager Assistant
+    path: project_manager/app.py
+    port: 8093
+    description: KanbanFlow worker hour budgets, PM packet checklists, and transparent LLM-assisted weekly planning
+    reverse_proxy:
+      env_prefix: PROJECT_MANAGER
+      remote_port: 19093
+
 # Panel Grouping - Controls which tab each tool/app appears in.
 # Each panel must have explicit tool_ids and dash_ids lists.
 # Ordering within each list determines card render order.
@@ -209,6 +218,7 @@ panel_groups:
     tab_id: manager-panel
     tool_ids: []
     dash_ids:
+      - project-manager
       - docs-server
 
   gaming:
@@ -308,6 +318,7 @@ personas:
       - docs-server
       - data-capture-email-server
       - copilot-model-usage
+      - project-manager
 
 
   # BDSG:
